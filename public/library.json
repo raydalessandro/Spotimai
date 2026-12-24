@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-04T23:00:38.186Z",
+  "generatedAt": "2026-12-24T18:11:49.645Z",
   "tracks": [
     {
       "id": "qrtm3prajo",
@@ -456,6 +456,76 @@
       "path": "canzoni-per-bambini/l-isola-dei-3-venti/l-isola-dei-3-venti-2026/05-il-girotondo-del-raccolto.mp3"
     },
     {
+      "id": "1miynerabt",
+      "title": "Rocco e Zara",
+      "artist": "Rocco e Zara",
+      "album": "Le canzoni",
+      "genre": "Canzoni per Bambini",
+      "duration": 210,
+      "year": 2026,
+      "path": "canzoni-per-bambini/rocco-e-zara/le-canzoni/01-rocco-e-zara.mp3"
+    },
+    {
+      "id": "xfbmv5xg84",
+      "title": "La Prima Tigre (Ninna nanna)",
+      "artist": "Rocco e Zara",
+      "album": "Le canzoni",
+      "genre": "Canzoni per Bambini",
+      "duration": 68,
+      "year": 2026,
+      "path": "canzoni-per-bambini/rocco-e-zara/le-canzoni/02-la-prima-tigre.mp3"
+    },
+    {
+      "id": "ku66d5k5dr",
+      "title": "La tempesta",
+      "artist": "Rocco e Zara",
+      "album": "Le canzoni",
+      "genre": "Canzoni per Bambini",
+      "duration": 192,
+      "year": 2026,
+      "path": "canzoni-per-bambini/rocco-e-zara/le-canzoni/03-la-tempesta.mp3"
+    },
+    {
+      "id": "ecchjmacso",
+      "title": "Sulla collina stasera",
+      "artist": "Rocco e Zara",
+      "album": "Le canzoni",
+      "genre": "Canzoni per Bambini",
+      "duration": 211,
+      "year": 2026,
+      "path": "canzoni-per-bambini/rocco-e-zara/le-canzoni/04-sulla-collina-stasera.mp3"
+    },
+    {
+      "id": "6ltj6yhj3b",
+      "title": "Due mondi",
+      "artist": "Rocco e Zara",
+      "album": "Le colonne sonore",
+      "genre": "Canzoni per Bambini",
+      "duration": 240,
+      "year": 2026,
+      "path": "canzoni-per-bambini/rocco-e-zara/le-colonne-sonore/01-due-mondi.mp3"
+    },
+    {
+      "id": "lp3tuo8mcf",
+      "title": "L'acqua e la notte",
+      "artist": "Rocco e Zara",
+      "album": "Le colonne sonore",
+      "genre": "Canzoni per Bambini",
+      "duration": 263,
+      "year": 2026,
+      "path": "canzoni-per-bambini/rocco-e-zara/le-colonne-sonore/02-l-acqua-e-la-notte.mp3"
+    },
+    {
+      "id": "n7sdoe8b5i",
+      "title": "La tempesta e il riparo",
+      "artist": "Rocco e Zara",
+      "album": "Le colonne sonore",
+      "genre": "Canzoni per Bambini",
+      "duration": 213,
+      "year": 2026,
+      "path": "canzoni-per-bambini/rocco-e-zara/le-colonne-sonore/03-la-tempesta-e-il-riparo.mp3"
+    },
+    {
       "id": "i1jf8xn8sm",
       "title": "Alpha 10 Hz · ambient · 5 min loop",
       "artist": "Binaurali",
@@ -590,7 +660,14 @@
         "cd5jqmi21j",
         "wsk7chtb6p",
         "2lb1wo5q1q",
-        "skg79ci7h4"
+        "skg79ci7h4",
+        "1miynerabt",
+        "xfbmv5xg84",
+        "ku66d5k5dr",
+        "ecchjmacso",
+        "6ltj6yhj3b",
+        "lp3tuo8mcf",
+        "n7sdoe8b5i"
       ],
       "Risonanze": [
         "i1jf8xn8sm",
@@ -669,6 +746,15 @@
         "wsk7chtb6p",
         "2lb1wo5q1q",
         "skg79ci7h4"
+      ],
+      "Rocco e Zara": [
+        "1miynerabt",
+        "xfbmv5xg84",
+        "ku66d5k5dr",
+        "ecchjmacso",
+        "6ltj6yhj3b",
+        "lp3tuo8mcf",
+        "n7sdoe8b5i"
       ],
       "Binaurali": [
         "i1jf8xn8sm",
@@ -791,6 +877,17 @@
         "wsk7chtb6p",
         "2lb1wo5q1q",
         "skg79ci7h4"
+      ],
+      "Le canzoni|Rocco e Zara": [
+        "1miynerabt",
+        "xfbmv5xg84",
+        "ku66d5k5dr",
+        "ecchjmacso"
+      ],
+      "Le colonne sonore|Rocco e Zara": [
+        "6ltj6yhj3b",
+        "lp3tuo8mcf",
+        "n7sdoe8b5i"
       ],
       "Calm Focus Ambient|Binaurali": [
         "i1jf8xn8sm"
